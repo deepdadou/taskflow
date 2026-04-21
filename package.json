@@ -1,0 +1,22 @@
+{
+  "name": "@mazhu/taskflow",
+  "version": "1.0.0",
+  "description": "Terminal task tracker — like Todoist, but in your terminal",
+  "main": "src/index.js",
+  "bin": {
+    "taskflow": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "task",
+    "todo",
+    "cli",
+    "tracker"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
